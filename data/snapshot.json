@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:52:18.258Z",
+  "updatedAt": "2026-11-29T19:00:12.852Z",
   "season": 2026,
   "levels": [
     {
@@ -31,7 +31,7 @@
           "name": "Alec Bohm",
           "profileUrl": "https://www.mlb.com/player/alec-bohm-664761",
           "pos": "3B",
-          "jersey": "",
+          "jersey": "8",
           "status": "Active",
           "team": "Kansas City Royals",
           "bats": "R",
@@ -7063,6 +7063,14 @@
   },
   "transactions": [
     {
+      "id": 951393,
+      "date": "2026-11-27",
+      "person": "Alec Bohm",
+      "description": "Kansas City Royals activated 3B Alec Bohm.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
       "id": 951257,
       "date": "2026-11-27",
       "person": "Alec Bohm",
@@ -7129,10 +7137,10 @@
     {
       "id": 950608,
       "date": "2026-11-18",
-      "person": "José A. Ferrer",
+      "person": "L.P. Langevin",
       "description": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur.",
-      "fromTeam": "Seattle Mariners",
-      "toTeam": "Kansas City Royals"
+      "fromTeam": "Kansas City Royals",
+      "toTeam": "Seattle Mariners"
     },
     {
       "id": 950622,
@@ -7143,18 +7151,26 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950378,
-      "date": "2026-11-17",
-      "person": "Carson Roccaforte",
-      "description": "Kansas City Royals selected the contract of CF Carson Roccaforte from Omaha Storm Chasers.",
-      "fromTeam": "Omaha Storm Chasers",
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 950379,
       "date": "2026-11-17",
       "person": "Lucas Braun",
       "description": "Kansas City Royals selected the contract of RHP Lucas Braun from Omaha Storm Chasers.",
+      "fromTeam": "Omaha Storm Chasers",
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 950357,
+      "date": "2026-11-17",
+      "person": "Angel Bastardo",
+      "description": "Boston Red Sox traded RHP Angel Bastardo to Kansas City Royals for SS Jack Pineda.",
+      "fromTeam": "Boston Red Sox",
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 950378,
+      "date": "2026-11-17",
+      "person": "Carson Roccaforte",
+      "description": "Kansas City Royals selected the contract of CF Carson Roccaforte from Omaha Storm Chasers.",
       "fromTeam": "Omaha Storm Chasers",
       "toTeam": "Kansas City Royals"
     },
@@ -7173,14 +7189,6 @@
       "description": "Kansas City Royals signed free agent RHP Vince Velasquez to a minor league contract.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950357,
-      "date": "2026-11-17",
-      "person": "Jack Pineda",
-      "description": "Boston Red Sox traded RHP Angel Bastardo to Kansas City Royals for SS Jack Pineda.",
-      "fromTeam": "Kansas City Royals",
-      "toTeam": "Boston Red Sox"
     },
     {
       "id": 950101,
