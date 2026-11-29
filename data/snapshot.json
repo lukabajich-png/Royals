@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:22:16.148Z",
+  "updatedAt": "2026-11-29T02:27:33.766Z",
   "season": 2026,
   "levels": [
     {
@@ -7063,18 +7063,18 @@
   },
   "transactions": [
     {
-      "id": 951258,
-      "date": "2026-11-27",
-      "person": "Mitch Spence",
-      "description": "Kansas City Royals designated RHP Mitch Spence for assignment.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 951257,
       "date": "2026-11-27",
       "person": "Alec Bohm",
       "description": "Kansas City Royals signed free agent 3B Alec Bohm.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 951258,
+      "date": "2026-11-27",
+      "person": "Mitch Spence",
+      "description": "Kansas City Royals designated RHP Mitch Spence for assignment.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7095,6 +7095,14 @@
       "toTeam": "Kansas City Royals"
     },
     {
+      "id": 950836,
+      "date": "2026-11-20",
+      "person": "Kyle Isbel",
+      "description": "CF Kyle Isbel elected free agency.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
       "id": 950835,
       "date": "2026-11-20",
       "person": "Nick Mears",
@@ -7111,14 +7119,6 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950836,
-      "date": "2026-11-20",
-      "person": "Kyle Isbel",
-      "description": "CF Kyle Isbel elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 950580,
       "date": "2026-11-18",
       "person": "Vince Velasquez",
@@ -7129,10 +7129,10 @@
     {
       "id": 950608,
       "date": "2026-11-18",
-      "person": "Maikel Garcia",
+      "person": "José A. Ferrer",
       "description": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur.",
-      "fromTeam": "Kansas City Royals",
-      "toTeam": "Seattle Mariners"
+      "fromTeam": "Seattle Mariners",
+      "toTeam": "Kansas City Royals"
     },
     {
       "id": 950622,
@@ -7140,14 +7140,6 @@
       "person": "Kyle Isbel",
       "description": "Kansas City Royals designated CF Kyle Isbel for assignment.",
       "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950379,
-      "date": "2026-11-17",
-      "person": "Lucas Braun",
-      "description": "Kansas City Royals selected the contract of RHP Lucas Braun from Omaha Storm Chasers.",
-      "fromTeam": "Omaha Storm Chasers",
       "toTeam": "Kansas City Royals"
     },
     {
@@ -7159,11 +7151,19 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950357,
+      "id": 950379,
       "date": "2026-11-17",
-      "person": "Angel Bastardo",
-      "description": "Boston Red Sox traded RHP Angel Bastardo to Kansas City Royals for SS Jack Pineda.",
-      "fromTeam": "Boston Red Sox",
+      "person": "Lucas Braun",
+      "description": "Kansas City Royals selected the contract of RHP Lucas Braun from Omaha Storm Chasers.",
+      "fromTeam": "Omaha Storm Chasers",
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 950377,
+      "date": "2026-11-17",
+      "person": "Nick Mears",
+      "description": "Kansas City Royals designated RHP Nick Mears for assignment.",
+      "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
     {
@@ -7175,12 +7175,12 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950377,
+      "id": 950357,
       "date": "2026-11-17",
-      "person": "Nick Mears",
-      "description": "Kansas City Royals designated RHP Nick Mears for assignment.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
+      "person": "Jack Pineda",
+      "description": "Boston Red Sox traded RHP Angel Bastardo to Kansas City Royals for SS Jack Pineda.",
+      "fromTeam": "Kansas City Royals",
+      "toTeam": "Boston Red Sox"
     },
     {
       "id": 950101,
@@ -7443,62 +7443,6 @@
       "date": "2026-10-30",
       "person": "Carlos Estévez",
       "description": "RHP Carlos Estévez elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951265,
-      "date": "2026-10-29",
-      "person": "Luinder Avila",
-      "description": "Kansas City Royals activated RHP Luinder Avila from the 60-day injured list.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 947374,
-      "date": "2026-10-29",
-      "person": "Luke Maile",
-      "description": "C Luke Maile elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 947350,
-      "date": "2026-10-29",
-      "person": "Josh Rojas",
-      "description": "3B Josh Rojas elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 947382,
-      "date": "2026-10-29",
-      "person": "Craig Kimbrel",
-      "description": "RHP Craig Kimbrel elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 947299,
-      "date": "2026-10-29",
-      "person": "Jonathan India",
-      "description": "2B Jonathan India elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951266,
-      "date": "2026-10-29",
-      "person": "Stephen Kolek",
-      "description": "Kansas City Royals activated RHP Stephen Kolek from the 60-day injured list.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951264,
-      "date": "2026-10-29",
-      "person": "Cole Ragans",
-      "description": "Kansas City Royals activated LHP Cole Ragans from the 60-day injured list.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     }
