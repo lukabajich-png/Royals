@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:15:54.921Z",
+  "updatedAt": "2026-11-30T23:31:11.885Z",
   "season": 2026,
   "levels": [
     {
@@ -7207,26 +7207,10 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 948181,
+      "id": 948537,
       "date": "2026-11-02",
-      "person": "Isaiah Jackson",
-      "description": "ACL Royals activated RHP Isaiah Jackson from the 60-day injured list.",
-      "fromTeam": null,
-      "toTeam": "ACL Royals"
-    },
-    {
-      "id": 948539,
-      "date": "2026-11-02",
-      "person": "Lance Hartley",
-      "description": "ACL Royals activated RHP Lance Hartley from the full-season injured list.",
-      "fromTeam": null,
-      "toTeam": "ACL Royals"
-    },
-    {
-      "id": 948536,
-      "date": "2026-11-02",
-      "person": "David Rodriguez",
-      "description": "ACL Royals activated LHP David Rodriguez from the 60-day injured list.",
+      "person": "Gijs Van Den Brink",
+      "description": "ACL Royals activated LHP Gijs Van Den Brink from the 60-day injured list.",
       "fromTeam": null,
       "toTeam": "ACL Royals"
     },
@@ -7239,10 +7223,26 @@
       "toTeam": "ACL Royals"
     },
     {
-      "id": 948537,
+      "id": 948538,
       "date": "2026-11-02",
-      "person": "Gijs Van Den Brink",
-      "description": "ACL Royals activated LHP Gijs Van Den Brink from the 60-day injured list.",
+      "person": "Sthiven Benitez",
+      "description": "ACL Royals activated RHP Sthiven Benitez from the full-season injured list.",
+      "fromTeam": null,
+      "toTeam": "ACL Royals"
+    },
+    {
+      "id": 948181,
+      "date": "2026-11-02",
+      "person": "Isaiah Jackson",
+      "description": "ACL Royals activated RHP Isaiah Jackson from the 60-day injured list.",
+      "fromTeam": null,
+      "toTeam": "ACL Royals"
+    },
+    {
+      "id": 948536,
+      "date": "2026-11-02",
+      "person": "David Rodriguez",
+      "description": "ACL Royals activated LHP David Rodriguez from the 60-day injured list.",
       "fromTeam": null,
       "toTeam": "ACL Royals"
     },
@@ -7255,10 +7255,10 @@
       "toTeam": "ACL Royals"
     },
     {
-      "id": 948538,
+      "id": 948539,
       "date": "2026-11-02",
-      "person": "Sthiven Benitez",
-      "description": "ACL Royals activated RHP Sthiven Benitez from the full-season injured list.",
+      "person": "Lance Hartley",
+      "description": "ACL Royals activated RHP Lance Hartley from the full-season injured list.",
       "fromTeam": null,
       "toTeam": "ACL Royals"
     },
