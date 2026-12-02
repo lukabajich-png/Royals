@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:13:05.322Z",
+  "updatedAt": "2026-12-02T10:56:28.590Z",
   "season": 2026,
   "levels": [
     {
@@ -165,6 +165,29 @@
           "trend": null
         },
         {
+          "id": 687394,
+          "name": "Jack Brannigan",
+          "profileUrl": "https://www.mlb.com/player/jack-brannigan-687394",
+          "pos": "SS",
+          "jersey": "",
+          "status": "Active",
+          "team": "Kansas City Royals",
+          "bats": "R",
+          "throws": "R",
+          "orgRank": null,
+          "top100Rank": null,
+          "g": 2,
+          "avg": ".000",
+          "obp": ".000",
+          "slg": ".000",
+          "ops": ".000",
+          "hr": 0,
+          "rbi": 0,
+          "sb": 0,
+          "hasStats": true,
+          "trend": null
+        },
+        {
           "id": 670231,
           "name": "John Rave",
           "profileUrl": "https://www.mlb.com/player/john-rave-670231",
@@ -230,6 +253,29 @@
           "hr": 13,
           "rbi": 50,
           "sb": 3,
+          "hasStats": true,
+          "trend": null
+        },
+        {
+          "id": 664702,
+          "name": "Myles Straw",
+          "profileUrl": "https://www.mlb.com/player/myles-straw-664702",
+          "pos": "CF",
+          "jersey": "",
+          "status": "Active",
+          "team": "Kansas City Royals",
+          "bats": "R",
+          "throws": "R",
+          "orgRank": null,
+          "top100Rank": null,
+          "g": 147,
+          "avg": ".241",
+          "obp": ".304",
+          "slg": ".342",
+          "ops": ".646",
+          "hr": 3,
+          "rbi": 26,
+          "sb": 7,
           "hasStats": true,
           "trend": null
         },
@@ -512,6 +558,29 @@
           "trend": null
         },
         {
+          "id": 518886,
+          "name": "Craig Kimbrel",
+          "profileUrl": "https://www.mlb.com/player/craig-kimbrel-518886",
+          "pos": "P",
+          "jersey": "26",
+          "status": "Active",
+          "team": "Kansas City Royals",
+          "bats": "R",
+          "throws": "R",
+          "orgRank": null,
+          "top100Rank": null,
+          "g": 46,
+          "w": 1,
+          "l": 5,
+          "sv": 1,
+          "era": "4.50",
+          "whip": "1.35",
+          "ip": "46.0",
+          "so": 40,
+          "hasStats": true,
+          "trend": null
+        },
+        {
           "id": 663738,
           "name": "Daniel Lynch IV",
           "profileUrl": "https://www.mlb.com/player/daniel-lynch-iv-663738",
@@ -742,29 +811,6 @@
           "trend": null
         },
         {
-          "id": 676510,
-          "name": "Nolan Hoffman",
-          "profileUrl": "https://www.mlb.com/player/nolan-hoffman-676510",
-          "pos": "P",
-          "jersey": "35",
-          "status": "Active",
-          "team": "Kansas City Royals",
-          "bats": "R",
-          "throws": "R",
-          "orgRank": null,
-          "top100Rank": null,
-          "g": 15,
-          "w": 0,
-          "l": 0,
-          "sv": 0,
-          "era": "3.60",
-          "whip": "1.53",
-          "ip": "15.0",
-          "so": 12,
-          "hasStats": true,
-          "trend": null
-        },
-        {
           "id": 677976,
           "name": "Randy Dobnak",
           "profileUrl": "https://www.mlb.com/player/randy-dobnak-677976",
@@ -834,29 +880,6 @@
           "trend": null
         },
         {
-          "id": 702352,
-          "name": "Spencer Bivens",
-          "profileUrl": "https://www.mlb.com/player/spencer-bivens-702352",
-          "pos": "P",
-          "jersey": "76",
-          "status": "Active",
-          "team": "Kansas City Royals",
-          "bats": "R",
-          "throws": "R",
-          "orgRank": null,
-          "top100Rank": null,
-          "g": 6,
-          "w": 0,
-          "l": 0,
-          "sv": 0,
-          "era": "9.39",
-          "whip": "2.48",
-          "ip": "7.2",
-          "so": 12,
-          "hasStats": true,
-          "trend": null
-        },
-        {
           "id": 663568,
           "name": "Stephen Kolek",
           "profileUrl": "https://www.mlb.com/player/stephen-kolek-663568",
@@ -900,29 +923,6 @@
           "ip": "58.2",
           "so": 65,
           "hasStats": true,
-          "trend": null
-        },
-        {
-          "id": 686632,
-          "name": "Steven Zobac",
-          "profileUrl": "https://www.mlb.com/player/steven-zobac-686632",
-          "pos": "P",
-          "jersey": "63",
-          "status": "Active",
-          "team": "Kansas City Royals",
-          "bats": "L",
-          "throws": "R",
-          "orgRank": 14,
-          "top100Rank": null,
-          "g": null,
-          "w": null,
-          "l": null,
-          "sv": null,
-          "era": null,
-          "whip": null,
-          "ip": null,
-          "so": null,
-          "hasStats": false,
           "trend": null
         },
         {
@@ -6892,30 +6892,6 @@
         "level": "Single-A"
       },
       {
-        "id": 686632,
-        "name": "Steven Zobac",
-        "profileUrl": "https://www.mlb.com/player/steven-zobac-686632",
-        "pos": "P",
-        "jersey": "63",
-        "status": "Active",
-        "team": "Kansas City Royals",
-        "bats": "L",
-        "throws": "R",
-        "orgRank": 14,
-        "top100Rank": null,
-        "g": null,
-        "w": null,
-        "l": null,
-        "sv": null,
-        "era": null,
-        "whip": null,
-        "ip": null,
-        "so": null,
-        "hasStats": false,
-        "trend": null,
-        "level": "MLB"
-      },
-      {
         "id": 814351,
         "name": "Lucas Braun",
         "profileUrl": "https://www.mlb.com/player/lucas-braun-814351",
@@ -7063,10 +7039,50 @@
   },
   "transactions": [
     {
-      "id": 951393,
+      "id": 951525,
+      "date": "2026-12-01",
+      "person": "Nolan Hoffman",
+      "description": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman.",
+      "fromTeam": "Kansas City Royals",
+      "toTeam": "Pittsburgh Pirates"
+    },
+    {
+      "id": 951530,
+      "date": "2026-12-01",
+      "person": "Myles Straw",
+      "description": "Kansas City Royals signed free agent CF Myles Straw.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 951528,
+      "date": "2026-12-01",
+      "person": "Spencer Bivens",
+      "description": "Kansas City Royals designated RHP Spencer Bivens for assignment.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 951527,
+      "date": "2026-12-01",
+      "person": "Craig Kimbrel",
+      "description": "Kansas City Royals signed free agent RHP Craig Kimbrel.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 951529,
+      "date": "2026-12-01",
+      "person": "Steven Zobac",
+      "description": "Kansas City Royals designated RHP Steven Zobac for assignment.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 951258,
       "date": "2026-11-27",
-      "person": "Alec Bohm",
-      "description": "Kansas City Royals activated 3B Alec Bohm.",
+      "person": "Mitch Spence",
+      "description": "Kansas City Royals designated RHP Mitch Spence for assignment.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7079,10 +7095,10 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 951258,
+      "id": 951393,
       "date": "2026-11-27",
-      "person": "Mitch Spence",
-      "description": "Kansas City Royals designated RHP Mitch Spence for assignment.",
+      "person": "Alec Bohm",
+      "description": "Kansas City Royals activated 3B Alec Bohm.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7103,6 +7119,14 @@
       "toTeam": "Kansas City Royals"
     },
     {
+      "id": 950834,
+      "date": "2026-11-20",
+      "person": "Anthony Gose",
+      "description": "LHP Anthony Gose elected free agency.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
       "id": 950836,
       "date": "2026-11-20",
       "person": "Kyle Isbel",
@@ -7119,14 +7143,6 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950834,
-      "date": "2026-11-20",
-      "person": "Anthony Gose",
-      "description": "LHP Anthony Gose elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 950580,
       "date": "2026-11-18",
       "person": "Vince Velasquez",
@@ -7137,7 +7153,7 @@
     {
       "id": 950608,
       "date": "2026-11-18",
-      "person": "L.P. Langevin",
+      "person": "Maikel Garcia",
       "description": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur.",
       "fromTeam": "Kansas City Royals",
       "toTeam": "Seattle Mariners"
@@ -7159,14 +7175,6 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950357,
-      "date": "2026-11-17",
-      "person": "Angel Bastardo",
-      "description": "Boston Red Sox traded RHP Angel Bastardo to Kansas City Royals for SS Jack Pineda.",
-      "fromTeam": "Boston Red Sox",
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 950378,
       "date": "2026-11-17",
       "person": "Carson Roccaforte",
@@ -7175,18 +7183,26 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950377,
+      "id": 950357,
       "date": "2026-11-17",
-      "person": "Nick Mears",
-      "description": "Kansas City Royals designated RHP Nick Mears for assignment.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
+      "person": "Jack Pineda",
+      "description": "Boston Red Sox traded RHP Angel Bastardo to Kansas City Royals for SS Jack Pineda.",
+      "fromTeam": "Kansas City Royals",
+      "toTeam": "Boston Red Sox"
     },
     {
       "id": 950579,
       "date": "2026-11-17",
       "person": "Vince Velasquez",
       "description": "Kansas City Royals signed free agent RHP Vince Velasquez to a minor league contract.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 950377,
+      "date": "2026-11-17",
+      "person": "Nick Mears",
+      "description": "Kansas City Royals designated RHP Nick Mears for assignment.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7263,14 +7279,6 @@
       "toTeam": "ACL Royals"
     },
     {
-      "id": 948633,
-      "date": "2026-11-02",
-      "person": "Diony Brujan",
-      "description": "DSL Royals Ventura activated LHP Diony Brujan from the 60-day injured list.",
-      "fromTeam": null,
-      "toTeam": "DSL Royals Ventura"
-    },
-    {
       "id": 948634,
       "date": "2026-11-02",
       "person": "Andy Sanchez",
@@ -7279,18 +7287,18 @@
       "toTeam": "DSL Royals Ventura"
     },
     {
-      "id": 948256,
+      "id": 948633,
       "date": "2026-11-02",
-      "person": "Carter Frederick",
-      "description": "Quad Cities River Bandits activated OF Carter Frederick from the 60-day injured list.",
+      "person": "Diony Brujan",
+      "description": "DSL Royals Ventura activated LHP Diony Brujan from the 60-day injured list.",
       "fromTeam": null,
-      "toTeam": "Quad Cities River Bandits"
+      "toTeam": "DSL Royals Ventura"
     },
     {
-      "id": 948258,
+      "id": 948257,
       "date": "2026-11-02",
-      "person": "Chase Isbell",
-      "description": "Quad Cities River Bandits activated RHP Chase Isbell from the full-season injured list.",
+      "person": "Bryson Dudley",
+      "description": "Quad Cities River Bandits activated RHP Bryson Dudley from the full-season injured list.",
       "fromTeam": null,
       "toTeam": "Quad Cities River Bandits"
     },
@@ -7311,28 +7319,20 @@
       "toTeam": "Quad Cities River Bandits"
     },
     {
-      "id": 948257,
+      "id": 948256,
       "date": "2026-11-02",
-      "person": "Bryson Dudley",
-      "description": "Quad Cities River Bandits activated RHP Bryson Dudley from the full-season injured list.",
+      "person": "Carter Frederick",
+      "description": "Quad Cities River Bandits activated OF Carter Frederick from the 60-day injured list.",
       "fromTeam": null,
       "toTeam": "Quad Cities River Bandits"
     },
     {
-      "id": 948750,
+      "id": 948258,
       "date": "2026-11-02",
-      "person": "Nate Ackenhausen",
-      "description": "Northwest Arkansas Naturals released LHP Nate Ackenhausen.",
+      "person": "Chase Isbell",
+      "description": "Quad Cities River Bandits activated RHP Chase Isbell from the full-season injured list.",
       "fromTeam": null,
-      "toTeam": "Northwest Arkansas Naturals"
-    },
-    {
-      "id": 948106,
-      "date": "2026-11-02",
-      "person": "Christian Chamberlain",
-      "description": "Northwest Arkansas Naturals activated LHP Christian Chamberlain from the 60-day injured list.",
-      "fromTeam": null,
-      "toTeam": "Northwest Arkansas Naturals"
+      "toTeam": "Quad Cities River Bandits"
     },
     {
       "id": 948105,
@@ -7357,6 +7357,62 @@
       "description": "RHP Grant Gambrell elected free agency.",
       "fromTeam": null,
       "toTeam": "Northwest Arkansas Naturals"
+    },
+    {
+      "id": 948750,
+      "date": "2026-11-02",
+      "person": "Nate Ackenhausen",
+      "description": "Northwest Arkansas Naturals released LHP Nate Ackenhausen.",
+      "fromTeam": null,
+      "toTeam": "Northwest Arkansas Naturals"
+    },
+    {
+      "id": 948106,
+      "date": "2026-11-02",
+      "person": "Christian Chamberlain",
+      "description": "Northwest Arkansas Naturals activated LHP Christian Chamberlain from the 60-day injured list.",
+      "fromTeam": null,
+      "toTeam": "Northwest Arkansas Naturals"
+    },
+    {
+      "id": 949541,
+      "date": "2026-11-02",
+      "person": "Connor Kaiser",
+      "description": "SS Connor Kaiser elected free agency.",
+      "fromTeam": null,
+      "toTeam": "Omaha Storm Chasers"
+    },
+    {
+      "id": 949176,
+      "date": "2026-11-02",
+      "person": "Scott Alexander",
+      "description": "LHP Scott Alexander elected free agency.",
+      "fromTeam": null,
+      "toTeam": "Omaha Storm Chasers"
+    },
+    {
+      "id": 949172,
+      "date": "2026-11-02",
+      "person": "Matt Moore",
+      "description": "LHP Matt Moore elected free agency.",
+      "fromTeam": null,
+      "toTeam": "Omaha Storm Chasers"
+    },
+    {
+      "id": 949170,
+      "date": "2026-11-02",
+      "person": "Vince Velasquez",
+      "description": "RHP Vince Velasquez elected free agency.",
+      "fromTeam": null,
+      "toTeam": "Omaha Storm Chasers"
+    },
+    {
+      "id": 948952,
+      "date": "2026-11-02",
+      "person": "Luke Little",
+      "description": "LHP Luke Little elected free agency.",
+      "fromTeam": null,
+      "toTeam": "Omaha Storm Chasers"
     },
     {
       "id": 949120,
@@ -7391,42 +7447,10 @@
       "toTeam": "Omaha Storm Chasers"
     },
     {
-      "id": 949172,
+      "id": 949086,
       "date": "2026-11-02",
-      "person": "Matt Moore",
-      "description": "LHP Matt Moore elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Omaha Storm Chasers"
-    },
-    {
-      "id": 949541,
-      "date": "2026-11-02",
-      "person": "Connor Kaiser",
-      "description": "SS Connor Kaiser elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Omaha Storm Chasers"
-    },
-    {
-      "id": 949176,
-      "date": "2026-11-02",
-      "person": "Scott Alexander",
-      "description": "LHP Scott Alexander elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Omaha Storm Chasers"
-    },
-    {
-      "id": 949170,
-      "date": "2026-11-02",
-      "person": "Vince Velasquez",
-      "description": "RHP Vince Velasquez elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Omaha Storm Chasers"
-    },
-    {
-      "id": 948952,
-      "date": "2026-11-02",
-      "person": "Luke Little",
-      "description": "LHP Luke Little elected free agency.",
+      "person": "Elih Marrero",
+      "description": "C Elih Marrero elected free agency.",
       "fromTeam": null,
       "toTeam": "Omaha Storm Chasers"
     },
@@ -7435,14 +7459,6 @@
       "date": "2026-11-02",
       "person": "Alejo Lopez",
       "description": "2B Alejo Lopez elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Omaha Storm Chasers"
-    },
-    {
-      "id": 949086,
-      "date": "2026-11-02",
-      "person": "Elih Marrero",
-      "description": "C Elih Marrero elected free agency.",
       "fromTeam": null,
       "toTeam": "Omaha Storm Chasers"
     }
@@ -8938,10 +8954,10 @@
       "school": "California",
       "signingBonus": "500000",
       "currentOrgRank": 14,
-      "currentLevel": "MLB",
-      "otherOrgName": null,
-      "otherTeamName": null,
-      "otherLevel": null,
+      "currentLevel": null,
+      "otherOrgName": "Kansas City Royals",
+      "otherTeamName": "Kansas City Royals",
+      "otherLevel": "MLB",
       "lastPlayedYear": null
     },
     {
