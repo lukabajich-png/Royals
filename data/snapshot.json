@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:54:28.261Z",
+  "updatedAt": "2026-12-08T01:20:49.490Z",
   "season": 2026,
   "levels": [
     {
@@ -7266,22 +7266,6 @@
       "date": "2026-11-17",
       "person": "Nick Mears",
       "description": "Kansas City Royals designated RHP Nick Mears for assignment.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950101,
-      "date": "2026-11-07",
-      "person": "Hobie Harris",
-      "description": "RHP Hobie Harris assigned to Omaha Storm Chasers.",
-      "fromTeam": null,
-      "toTeam": "Omaha Storm Chasers"
-    },
-    {
-      "id": 950100,
-      "date": "2026-11-07",
-      "person": "Hobie Harris",
-      "description": "Kansas City Royals signed free agent RHP Hobie Harris to a minor league contract.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     }
