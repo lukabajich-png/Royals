@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:57:33.876Z",
+  "updatedAt": "2026-12-09T23:16:00.632Z",
   "season": 2026,
   "levels": [
     {
@@ -1092,6 +1092,29 @@
           "trend": null
         },
         {
+          "id": 698929,
+          "name": "Jesus Hernandez",
+          "profileUrl": "https://www.mlb.com/player/jesus-hernandez-698929",
+          "pos": "3B",
+          "jersey": "",
+          "status": "Active",
+          "team": "Omaha Storm Chasers",
+          "bats": "R",
+          "throws": "R",
+          "orgRank": null,
+          "top100Rank": null,
+          "g": null,
+          "avg": null,
+          "obp": null,
+          "slg": null,
+          "ops": null,
+          "hr": null,
+          "rbi": null,
+          "sb": null,
+          "hasStats": false,
+          "trend": null
+        },
+        {
           "id": 681123,
           "name": "Luca Tresh",
           "profileUrl": "https://www.mlb.com/player/luca-tresh-681123",
@@ -1158,6 +1181,29 @@
           "rbi": 34,
           "sb": 17,
           "hasStats": true,
+          "trend": null
+        },
+        {
+          "id": 702283,
+          "name": "Tucker Toman",
+          "profileUrl": "https://www.mlb.com/player/tucker-toman-702283",
+          "pos": "3B",
+          "jersey": "",
+          "status": "Active",
+          "team": "Omaha Storm Chasers",
+          "bats": "L",
+          "throws": "R",
+          "orgRank": null,
+          "top100Rank": null,
+          "g": null,
+          "avg": null,
+          "obp": null,
+          "slg": null,
+          "ops": null,
+          "hr": null,
+          "rbi": null,
+          "sb": null,
+          "hasStats": false,
           "trend": null
         }
       ],
@@ -1370,29 +1416,6 @@
           "trend": null
         },
         {
-          "id": 687547,
-          "name": "Ryan Ramsey",
-          "profileUrl": "https://www.mlb.com/player/ryan-ramsey-687547",
-          "pos": "P",
-          "jersey": "53",
-          "status": "Active",
-          "team": "Omaha Storm Chasers",
-          "bats": "R",
-          "throws": "L",
-          "orgRank": null,
-          "top100Rank": null,
-          "g": 28,
-          "w": 5,
-          "l": 7,
-          "sv": 0,
-          "era": "6.07",
-          "whip": "1.63",
-          "ip": "115.2",
-          "so": 110,
-          "hasStats": true,
-          "trend": null
-        },
-        {
           "id": 621051,
           "name": "Steven Wilson",
           "profileUrl": "https://www.mlb.com/player/steven-wilson-621051",
@@ -1578,29 +1601,6 @@
           "hr": 0,
           "rbi": 2,
           "sb": 0,
-          "hasStats": true,
-          "trend": null
-        },
-        {
-          "id": 813386,
-          "name": "Justin Johnson",
-          "profileUrl": "https://www.mlb.com/player/justin-johnson-813386",
-          "pos": "2B",
-          "jersey": "3",
-          "status": "Active",
-          "team": "Northwest Arkansas Naturals",
-          "bats": "R",
-          "throws": "R",
-          "orgRank": null,
-          "top100Rank": null,
-          "g": 97,
-          "avg": ".205",
-          "obp": ".294",
-          "slg": ".385",
-          "ops": ".679",
-          "hr": 13,
-          "rbi": 47,
-          "sb": 11,
           "hasStats": true,
           "trend": null
         },
@@ -1971,29 +1971,6 @@
           "whip": "0.97",
           "ip": "11.1",
           "so": 15,
-          "hasStats": true,
-          "trend": null
-        },
-        {
-          "id": 699325,
-          "name": "Oscar Rayo",
-          "profileUrl": "https://www.mlb.com/player/oscar-rayo-699325",
-          "pos": "P",
-          "jersey": "49",
-          "status": "Active",
-          "team": "Northwest Arkansas Naturals",
-          "bats": "L",
-          "throws": "L",
-          "orgRank": null,
-          "top100Rank": null,
-          "g": 22,
-          "w": 2,
-          "l": 3,
-          "sv": 1,
-          "era": "4.15",
-          "whip": "0.92",
-          "ip": "47.2",
-          "so": 46,
           "hasStats": true,
           "trend": null
         },
@@ -7062,19 +7039,67 @@
   },
   "transactions": [
     {
+      "id": 952248,
+      "date": "2026-12-09",
+      "person": "Jesus Hernandez",
+      "description": "3B Jesus Hernandez assigned to Omaha Storm Chasers.",
+      "fromTeam": null,
+      "toTeam": "Omaha Storm Chasers"
+    },
+    {
+      "id": 952247,
+      "date": "2026-12-09",
+      "person": "Tucker Toman",
+      "description": "3B Tucker Toman assigned to Omaha Storm Chasers.",
+      "fromTeam": null,
+      "toTeam": "Omaha Storm Chasers"
+    },
+    {
+      "id": 952229,
+      "date": "2026-12-09",
+      "person": "Oscar Rayo",
+      "description": "Colorado Rockies purchased contract of LHP Oscar Rayo  in the Rule 5 Draft, AAA Phase.",
+      "fromTeam": "Kansas City Royals",
+      "toTeam": "Colorado Rockies"
+    },
+    {
+      "id": 952267,
+      "date": "2026-12-09",
+      "person": "Ryan Ramsey",
+      "description": "Seattle Mariners purchased contract of LHP Ryan Ramsey  in the Rule 5 Draft, AAA Phase.",
+      "fromTeam": "Kansas City Royals",
+      "toTeam": "Seattle Mariners"
+    },
+    {
+      "id": 952245,
+      "date": "2026-12-09",
+      "person": "Tucker Toman",
+      "description": "Kansas City Royals purchased contract of 3B Tucker Toman  in the Rule 5 Draft, AAA Phase.",
+      "fromTeam": "Toronto Blue Jays",
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 952246,
+      "date": "2026-12-09",
+      "person": "Jesus Hernandez",
+      "description": "Kansas City Royals purchased contract of 3B Jesus Hernandez  in the Rule 5 Draft, AAA Phase.",
+      "fromTeam": "Miami Marlins",
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 952335,
+      "date": "2026-12-09",
+      "person": "Justin Johnson",
+      "description": "Atlanta Braves purchased contract of 2B Justin Johnson  in the Rule 5 Draft, AAA Phase.",
+      "fromTeam": "Kansas City Royals",
+      "toTeam": "Atlanta Braves"
+    },
+    {
       "id": 951525,
       "date": "2026-12-01",
       "person": "Jack Brannigan",
       "description": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman.",
       "fromTeam": "Pittsburgh Pirates",
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951657,
-      "date": "2026-12-01",
-      "person": "Myles Straw",
-      "description": "Kansas City Royals activated CF Myles Straw.",
-      "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
     {
@@ -7086,10 +7111,26 @@
       "toTeam": "Kansas City Royals"
     },
     {
+      "id": 951527,
+      "date": "2026-12-01",
+      "person": "Craig Kimbrel",
+      "description": "Kansas City Royals signed free agent RHP Craig Kimbrel.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
       "id": 951528,
       "date": "2026-12-01",
       "person": "Spencer Bivens",
       "description": "Kansas City Royals designated RHP Spencer Bivens for assignment.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 951657,
+      "date": "2026-12-01",
+      "person": "Myles Straw",
+      "description": "Kansas City Royals activated CF Myles Straw.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7110,14 +7151,6 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 951527,
-      "date": "2026-12-01",
-      "person": "Craig Kimbrel",
-      "description": "Kansas City Royals signed free agent RHP Craig Kimbrel.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 951748,
       "date": "2026-11-30",
       "person": "Steven Wilson",
@@ -7130,14 +7163,6 @@
       "date": "2026-11-30",
       "person": "Steven Wilson",
       "description": "Kansas City Royals signed free agent RHP Steven Wilson to a minor league contract.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951393,
-      "date": "2026-11-27",
-      "person": "Alec Bohm",
-      "description": "Kansas City Royals activated 3B Alec Bohm.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7158,6 +7183,14 @@
       "toTeam": "Kansas City Royals"
     },
     {
+      "id": 951393,
+      "date": "2026-11-27",
+      "person": "Alec Bohm",
+      "description": "Kansas City Royals activated 3B Alec Bohm.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
       "id": 951097,
       "date": "2026-11-25",
       "person": "Tomas Rivas",
@@ -7174,10 +7207,10 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950834,
+      "id": 950835,
       "date": "2026-11-20",
-      "person": "Anthony Gose",
-      "description": "LHP Anthony Gose elected free agency.",
+      "person": "Nick Mears",
+      "description": "RHP Nick Mears elected free agency.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7190,10 +7223,10 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950835,
+      "id": 950834,
       "date": "2026-11-20",
-      "person": "Nick Mears",
-      "description": "RHP Nick Mears elected free agency.",
+      "person": "Anthony Gose",
+      "description": "LHP Anthony Gose elected free agency.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7214,14 +7247,6 @@
       "toTeam": "Seattle Mariners"
     },
     {
-      "id": 951658,
-      "date": "2026-11-18",
-      "person": "José A. Ferrer",
-      "description": "Kansas City Royals activated LHP José A. Ferrer.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 950622,
       "date": "2026-11-18",
       "person": "Kyle Isbel",
@@ -7230,19 +7255,11 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 950379,
-      "date": "2026-11-17",
-      "person": "Lucas Braun",
-      "description": "Kansas City Royals selected the contract of RHP Lucas Braun from Omaha Storm Chasers.",
-      "fromTeam": "Omaha Storm Chasers",
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950378,
-      "date": "2026-11-17",
-      "person": "Carson Roccaforte",
-      "description": "Kansas City Royals selected the contract of CF Carson Roccaforte from Omaha Storm Chasers.",
-      "fromTeam": "Omaha Storm Chasers",
+      "id": 951658,
+      "date": "2026-11-18",
+      "person": "José A. Ferrer",
+      "description": "Kansas City Royals activated LHP José A. Ferrer.",
+      "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
     {
@@ -7254,11 +7271,19 @@
       "toTeam": "Boston Red Sox"
     },
     {
-      "id": 950579,
+      "id": 950378,
       "date": "2026-11-17",
-      "person": "Vince Velasquez",
-      "description": "Kansas City Royals signed free agent RHP Vince Velasquez to a minor league contract.",
-      "fromTeam": null,
+      "person": "Carson Roccaforte",
+      "description": "Kansas City Royals selected the contract of CF Carson Roccaforte from Omaha Storm Chasers.",
+      "fromTeam": "Omaha Storm Chasers",
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 950379,
+      "date": "2026-11-17",
+      "person": "Lucas Braun",
+      "description": "Kansas City Royals selected the contract of RHP Lucas Braun from Omaha Storm Chasers.",
+      "fromTeam": "Omaha Storm Chasers",
       "toTeam": "Kansas City Royals"
     },
     {
@@ -7266,6 +7291,14 @@
       "date": "2026-11-17",
       "person": "Nick Mears",
       "description": "Kansas City Royals designated RHP Nick Mears for assignment.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 950579,
+      "date": "2026-11-17",
+      "person": "Vince Velasquez",
+      "description": "Kansas City Royals signed free agent RHP Vince Velasquez to a minor league contract.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     }
@@ -8523,10 +8556,10 @@
       "school": "Wake Forest",
       "signingBonus": "57500",
       "currentOrgRank": null,
-      "currentLevel": "AA",
-      "otherOrgName": null,
-      "otherTeamName": null,
-      "otherLevel": null,
+      "currentLevel": null,
+      "otherOrgName": "Atlanta Braves",
+      "otherTeamName": "Gwinnett Stripers",
+      "otherLevel": "AAA",
       "lastPlayedYear": null
     },
     {
@@ -8914,10 +8947,10 @@
       "school": "Maryland",
       "signingBonus": "125000",
       "currentOrgRank": null,
-      "currentLevel": "AAA",
-      "otherOrgName": null,
-      "otherTeamName": null,
-      "otherLevel": null,
+      "currentLevel": null,
+      "otherOrgName": "Seattle Mariners",
+      "otherTeamName": "Tacoma Rainiers",
+      "otherLevel": "AAA",
       "lastPlayedYear": null
     },
     {
