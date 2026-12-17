@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:31:06.472Z",
+  "updatedAt": "2026-12-17T23:04:56.851Z",
   "season": 2026,
   "levels": [
     {
@@ -5136,6 +5136,29 @@
           "trend": null
         },
         {
+          "id": 844967,
+          "name": "Francisco Garcia",
+          "profileUrl": "https://www.mlb.com/player/francisco-garcia-844967",
+          "pos": "P",
+          "jersey": "",
+          "status": "Active",
+          "team": "DSL Royals Fortuna",
+          "bats": "L",
+          "throws": "L",
+          "orgRank": null,
+          "top100Rank": null,
+          "g": null,
+          "w": null,
+          "l": null,
+          "sv": null,
+          "era": null,
+          "whip": null,
+          "ip": null,
+          "so": null,
+          "hasStats": false,
+          "trend": null
+        },
+        {
           "id": 837808,
           "name": "Garvell Pinales",
           "profileUrl": "https://www.mlb.com/player/garvell-pinales-837808",
@@ -7130,6 +7153,14 @@
     ]
   },
   "transactions": [
+    {
+      "id": 952941,
+      "date": "2026-12-17",
+      "person": "Francisco Garcia",
+      "description": "LHP Francisco Garcia assigned to DSL Royals Fortuna.",
+      "fromTeam": null,
+      "toTeam": "DSL Royals Fortuna"
+    },
     {
       "id": 952758,
       "date": "2026-12-13",
