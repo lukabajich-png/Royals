@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:04:56.851Z",
+  "updatedAt": "2026-12-18T02:18:58.698Z",
   "season": 2026,
   "levels": [
     {
@@ -7446,46 +7446,6 @@
       "date": "2026-11-18",
       "person": "José A. Ferrer",
       "description": "Kansas City Royals activated LHP José A. Ferrer.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950357,
-      "date": "2026-11-17",
-      "person": "Angel Bastardo",
-      "description": "Boston Red Sox traded RHP Angel Bastardo to Kansas City Royals for SS Jack Pineda.",
-      "fromTeam": "Boston Red Sox",
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950379,
-      "date": "2026-11-17",
-      "person": "Lucas Braun",
-      "description": "Kansas City Royals selected the contract of RHP Lucas Braun from Omaha Storm Chasers.",
-      "fromTeam": "Omaha Storm Chasers",
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950378,
-      "date": "2026-11-17",
-      "person": "Carson Roccaforte",
-      "description": "Kansas City Royals selected the contract of CF Carson Roccaforte from Omaha Storm Chasers.",
-      "fromTeam": "Omaha Storm Chasers",
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950377,
-      "date": "2026-11-17",
-      "person": "Nick Mears",
-      "description": "Kansas City Royals designated RHP Nick Mears for assignment.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950579,
-      "date": "2026-11-17",
-      "person": "Vince Velasquez",
-      "description": "Kansas City Royals signed free agent RHP Vince Velasquez to a minor league contract.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     }
