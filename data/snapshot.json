@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:26:18.448Z",
+  "updatedAt": "2026-12-19T02:29:05.700Z",
   "season": 2026,
   "levels": [
     {
@@ -7414,38 +7414,6 @@
       "date": "2026-11-20",
       "person": "Nick Mears",
       "description": "RHP Nick Mears elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950580,
-      "date": "2026-11-18",
-      "person": "Vince Velasquez",
-      "description": "RHP Vince Velasquez assigned to Omaha Storm Chasers.",
-      "fromTeam": null,
-      "toTeam": "Omaha Storm Chasers"
-    },
-    {
-      "id": 950608,
-      "date": "2026-11-18",
-      "person": "Bryce Miller",
-      "description": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur.",
-      "fromTeam": "Seattle Mariners",
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950622,
-      "date": "2026-11-18",
-      "person": "Kyle Isbel",
-      "description": "Kansas City Royals designated CF Kyle Isbel for assignment.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951658,
-      "date": "2026-11-18",
-      "person": "José A. Ferrer",
-      "description": "Kansas City Royals activated LHP José A. Ferrer.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     }
