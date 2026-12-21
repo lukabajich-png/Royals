@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:05:09.429Z",
+  "updatedAt": "2026-12-21T02:03:03.622Z",
   "season": 2026,
   "levels": [
     {
@@ -7390,30 +7390,6 @@
       "date": "2026-11-23",
       "person": "Caleb Thielbar",
       "description": "Kansas City Royals signed free agent LHP Caleb Thielbar.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950834,
-      "date": "2026-11-20",
-      "person": "Anthony Gose",
-      "description": "LHP Anthony Gose elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950836,
-      "date": "2026-11-20",
-      "person": "Kyle Isbel",
-      "description": "CF Kyle Isbel elected free agency.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 950835,
-      "date": "2026-11-20",
-      "person": "Nick Mears",
-      "description": "RHP Nick Mears elected free agency.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     }
