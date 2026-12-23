@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:57:55.703Z",
+  "updatedAt": "2026-12-23T01:10:26.352Z",
   "season": 2026,
   "levels": [
     {
@@ -7194,18 +7194,18 @@
       "toTeam": "Northwest Arkansas Naturals"
     },
     {
-      "id": 952761,
-      "date": "2026-12-12",
-      "person": "Justin Topa",
-      "description": "Kansas City Royals signed free agent RHP Justin Topa to a minor league contract.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 952755,
       "date": "2026-12-12",
       "person": "Joan Adon",
       "description": "Kansas City Royals signed free agent RHP Joan Adon to a minor league contract.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 952761,
+      "date": "2026-12-12",
+      "person": "Justin Topa",
+      "description": "Kansas City Royals signed free agent RHP Justin Topa to a minor league contract.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7258,12 +7258,12 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 952229,
+      "id": 952246,
       "date": "2026-12-09",
-      "person": "Oscar Rayo",
-      "description": "Colorado Rockies purchased contract of LHP Oscar Rayo  in the Rule 5 Draft, AAA Phase.",
-      "fromTeam": "Kansas City Royals",
-      "toTeam": "Colorado Rockies"
+      "person": "Jesus Hernandez",
+      "description": "Kansas City Royals purchased contract of 3B Jesus Hernandez  in the Rule 5 Draft, AAA Phase.",
+      "fromTeam": "Miami Marlins",
+      "toTeam": "Kansas City Royals"
     },
     {
       "id": 952267,
@@ -7274,20 +7274,28 @@
       "toTeam": "Seattle Mariners"
     },
     {
-      "id": 952246,
+      "id": 952229,
       "date": "2026-12-09",
-      "person": "Jesus Hernandez",
-      "description": "Kansas City Royals purchased contract of 3B Jesus Hernandez  in the Rule 5 Draft, AAA Phase.",
-      "fromTeam": "Miami Marlins",
-      "toTeam": "Kansas City Royals"
+      "person": "Oscar Rayo",
+      "description": "Colorado Rockies purchased contract of LHP Oscar Rayo  in the Rule 5 Draft, AAA Phase.",
+      "fromTeam": "Kansas City Royals",
+      "toTeam": "Colorado Rockies"
     },
     {
       "id": 951525,
       "date": "2026-12-01",
-      "person": "Nolan Hoffman",
+      "person": "Jack Brannigan",
       "description": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman.",
-      "fromTeam": "Kansas City Royals",
-      "toTeam": "Pittsburgh Pirates"
+      "fromTeam": "Pittsburgh Pirates",
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 951527,
+      "date": "2026-12-01",
+      "person": "Craig Kimbrel",
+      "description": "Kansas City Royals signed free agent RHP Craig Kimbrel.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
     },
     {
       "id": 951528,
@@ -7298,10 +7306,10 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 951527,
+      "id": 951868,
       "date": "2026-12-01",
-      "person": "Craig Kimbrel",
-      "description": "Kansas City Royals signed free agent RHP Craig Kimbrel.",
+      "person": "Connor Thomas",
+      "description": "Kansas City Royals activated LHP Connor Thomas.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7318,14 +7326,6 @@
       "date": "2026-12-01",
       "person": "Steven Zobac",
       "description": "Kansas City Royals designated RHP Steven Zobac for assignment.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951868,
-      "date": "2026-12-01",
-      "person": "Connor Thomas",
-      "description": "Kansas City Royals activated LHP Connor Thomas.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
@@ -7362,18 +7362,18 @@
       "toTeam": "Kansas City Royals"
     },
     {
-      "id": 951258,
-      "date": "2026-11-27",
-      "person": "Mitch Spence",
-      "description": "Kansas City Royals designated RHP Mitch Spence for assignment.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
       "id": 951257,
       "date": "2026-11-27",
       "person": "Alec Bohm",
       "description": "Kansas City Royals signed free agent 3B Alec Bohm.",
+      "fromTeam": null,
+      "toTeam": "Kansas City Royals"
+    },
+    {
+      "id": 951258,
+      "date": "2026-11-27",
+      "person": "Mitch Spence",
+      "description": "Kansas City Royals designated RHP Mitch Spence for assignment.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     },
