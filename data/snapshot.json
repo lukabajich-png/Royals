@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:31:30.226Z",
+  "updatedAt": "2026-12-24T00:51:30.636Z",
   "season": 2026,
   "levels": [
     {
@@ -7384,14 +7384,6 @@
       "description": "IF Tomas Rivas assigned to DSL Royals Ventura.",
       "fromTeam": null,
       "toTeam": "DSL Royals Ventura"
-    },
-    {
-      "id": 950954,
-      "date": "2026-11-23",
-      "person": "Caleb Thielbar",
-      "description": "Kansas City Royals signed free agent LHP Caleb Thielbar.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
     }
   ],
   "draftPicks": [
