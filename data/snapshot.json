@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:59:15.734Z",
+  "updatedAt": "2026-12-26T05:37:44.915Z",
   "season": 2026,
   "levels": [
     {
@@ -7376,14 +7376,6 @@
       "description": "Kansas City Royals designated RHP Mitch Spence for assignment.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951097,
-      "date": "2026-11-25",
-      "person": "Tomas Rivas",
-      "description": "IF Tomas Rivas assigned to DSL Royals Ventura.",
-      "fromTeam": null,
-      "toTeam": "DSL Royals Ventura"
     }
   ],
   "draftPicks": [
