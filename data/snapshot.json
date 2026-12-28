@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:47:10.437Z",
+  "updatedAt": "2026-12-28T02:40:49.786Z",
   "season": 2026,
   "levels": [
     {
@@ -7350,30 +7350,6 @@
       "date": "2026-11-30",
       "person": "Steven Wilson",
       "description": "Kansas City Royals signed free agent RHP Steven Wilson to a minor league contract.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951393,
-      "date": "2026-11-27",
-      "person": "Alec Bohm",
-      "description": "Kansas City Royals activated 3B Alec Bohm.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951257,
-      "date": "2026-11-27",
-      "person": "Alec Bohm",
-      "description": "Kansas City Royals signed free agent 3B Alec Bohm.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951258,
-      "date": "2026-11-27",
-      "person": "Mitch Spence",
-      "description": "Kansas City Royals designated RHP Mitch Spence for assignment.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     }
