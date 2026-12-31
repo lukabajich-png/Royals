@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:34:51.752Z",
+  "updatedAt": "2026-12-31T01:57:51.026Z",
   "season": 2026,
   "levels": [
     {
@@ -7334,22 +7334,6 @@
       "date": "2026-12-01",
       "person": "Myles Straw",
       "description": "Kansas City Royals signed free agent CF Myles Straw.",
-      "fromTeam": null,
-      "toTeam": "Kansas City Royals"
-    },
-    {
-      "id": 951748,
-      "date": "2026-11-30",
-      "person": "Steven Wilson",
-      "description": "RHP Steven Wilson assigned to Omaha Storm Chasers.",
-      "fromTeam": null,
-      "toTeam": "Omaha Storm Chasers"
-    },
-    {
-      "id": 951747,
-      "date": "2026-11-30",
-      "person": "Steven Wilson",
-      "description": "Kansas City Royals signed free agent RHP Steven Wilson to a minor league contract.",
       "fromTeam": null,
       "toTeam": "Kansas City Royals"
     }
